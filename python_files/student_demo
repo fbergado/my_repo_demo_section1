@@ -1,0 +1,13 @@
+from student import Student
+
+student1 = Student("Flo", "Bergado", "0602", "6")
+print(student1)
+
+student1.take_exam()
+print(student1)
+
+account2 = Student("Clare", "Hverecky", "1105", "2")
+student2.take_exam()
+print(account2)
+
+

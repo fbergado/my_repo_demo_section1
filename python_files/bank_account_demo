@@ -1,0 +1,13 @@
+from bank_account import BankAccount
+
+account1 = BankAccount("0602", 100)
+print(account1)
+
+account1.deposit(50)
+print(account1)
+
+account2 = BankAccount("0828", 10000)
+account2.withdraw(100)
+#if input non integer; NameError
+print(account2)
+
